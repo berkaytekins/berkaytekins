@@ -1,4 +1,4 @@
-### Hi, I'm Berkay 👋
+### Berkay Tekin
 
 AI-native growth marketer. I build agent teams and design the agents, their guardrails and the scripts around them, so growth work runs every week without a person babysitting it: creative production, a multilingual website, measurement, sales meetings and CRM operations.
 
