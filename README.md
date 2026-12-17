@@ -14,4 +14,6 @@ AI-native growth marketer. I build agent teams and design the agents, their guar
 | Convert | [sales-meeting-intelligence](https://github.com/berkaytekins/sales-meeting-intelligence) |
 | Operate | [revops-agent-team](https://github.com/berkaytekins/revops-agent-team) |
 
+**Open source:** [og-image-generator](https://github.com/berkaytekins/og-image-generator): branded Open Graph images for blog posts, single or bulk from a CSV.
+
 Claude Code · MCP · n8n · HubSpot · GA4 · Next.js
